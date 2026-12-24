@@ -7411,7 +7411,7 @@
 	(footprint "footprints:orph_hc_flag_left_textured_silkscreen"
 		(layer "B.Cu")
 		(uuid "ff82de25-a8c0-4fab-a82d-6b2af9767a74")
-		(at 213.259629 110.704532 180)
+		(at 217.082778 110.828466 180)
 		(property "Reference" "G***"
 			(at 0 0 0)
 			(layer "B.SilkS")

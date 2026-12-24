@@ -72,7 +72,15 @@
       "diff_pair_dimensions": [],
       "drc_exclusions": [
         [
-          "silk_overlap|188538567|86223927|4bf8223a-2797-4b0b-81f4-696cb51aa2f7|a6974f39-b784-4867-93eb-e6b8161b89ae",
+          "lib_footprint_mismatch|214321106|110691276|85128f2b-ff2a-47a3-9fdc-deca4f1a1e78|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "lib_footprint_mismatch|217131444|110914843|ff82de25-a8c0-4fab-a82d-6b2af9767a74|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "silk_overlap|188657614|86295356|4bf8223a-2797-4b0b-81f4-696cb51aa2f7|a6974f39-b784-4867-93eb-e6b8161b89ae",
           ""
         ]
       ],
